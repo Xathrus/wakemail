@@ -4,24 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wake Mail: Harbor Delivery</title>
+<meta name="description" content="An arcade game for iPhone. Steer a small mailboat and let its wake push floating parcels into their docks. 5,000 harbors, a new Daily Harbor every day, no ads.">
+<meta property="og:title" content="Wake Mail: Harbor Delivery">
+<meta property="og:description" content="You don't carry the mail. Your wake does. An arcade game for iPhone.">
+<meta property="og:image" content="https://wakemail.app/media/shot-2-double-delivery.jpg">
+<meta property="og:url" content="https://wakemail.app/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<header>
-<img src="icon.png" alt="Wake Mail app icon">
-<h1>Wake Mail: Harbor Delivery</h1>
-<p>An arcade game for iPhone</p>
-</header>
-<section>
-<h2>You don't carry the mail. Your wake does.</h2>
-<p>Steer a small mailboat around the harbor and let the wake behind it push floating parcels into their docks. 5,000 harbors, a new Daily Harbor every day, and no ads. The first 100 harbors are free.</p>
+<body class="home">
+
+<div class="hero">
+  <div class="hero-text">
+    <img class="icon" src="icon.png" alt="Wake Mail app icon">
+    <h1>Wake Mail</h1>
+    <p class="sub">Harbor Delivery</p>
+    <p class="tag">You don't carry the mail.<br>Your wake does.</p>
+    <p class="lede">Steer a small mailboat around the harbor and let the V-shaped wake behind it push floating parcels into their docks.</p>
+    <p class="soon">Coming soon to the App Store for iPhone</p>
+  </div>
+  <div class="phone">
+    <video src="media/double-delivery.mp4" autoplay muted loop playsinline preload="auto" aria-label="Gameplay: the boat sails between two parcels and its wake pushes one into each dock"></video>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h2 class="band">See it in action</h2>
+<div class="clips">
+  <figure>
+    <div class="phone small"><video src="media/current.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: delivering two parcels in a harbor with a current"></video></div>
+    <figcaption><strong>Read the current</strong>Some harbors carry parcels downstream. Push them where they will be, not where they are.</figcaption>
+  </figure>
+  <figure>
+    <div class="phone small"><video src="media/ferry.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: steering behind a ferry to deliver two parcels"></video></div>
+    <figcaption><strong>Dodge the ferry</strong>It crosses on its own schedule. Steer behind it and keep your line.</figcaption>
+  </figure>
+  <figure>
+    <div class="phone small"><video src="media/mines.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: weaving past mines to deliver two parcels"></video></div>
+    <figcaption><strong>Mind the mines</strong>Tight water, tighter turns. A clean route is a fast route.</figcaption>
+  </figure>
+</div>
+
+<h2 class="band">How it plays</h2>
+<div class="cards">
+  <section><h3>One finger</h3><p>Touch and hold the water. The boat turns toward your finger and keeps sailing.</p></section>
+  <section><h3>The wake does the work</h3><p>The two arms of your wake shove parcels sideways. Sail past a parcel, not into it.</p></section>
+  <section><h3>Double deliveries</h3><p>Thread the gap between two parcels and land both with a single pass.</p></section>
+  <section><h3>Three stars</h3><p>Deliver everything, then come back and do it faster to earn all three.</p></section>
+</div>
+
+<h2 class="band">What's on the route</h2>
+<div class="cards">
+  <section><h3>5,000 harbors</h3><p>Currents, ferries, mines and moving docks, mixed a little differently every time.</p></section>
+  <section><h3>A Daily Harbor</h3><p>One new harbor each day, the same for everyone, with a Game Center leaderboard.</p></section>
+  <section><h3>Free Play</h3><p>Endless harbors at three difficulties when you just want to sail.</p></section>
+  <section><h3>Plays offline</h3><p>No account, no ads, no tracking. Short harbors that fit a spare minute.</p></section>
+</div>
+
+<h2 class="band">Screenshots</h2>
+<div class="shots">
+  <img loading="lazy" src="media/shot-1-wake-delivers.jpg" alt="The boat's wake pushing parcels toward two docks">
+  <img loading="lazy" src="media/shot-2-double-delivery.jpg" alt="A double delivery: two parcels docked in one pass">
+  <img loading="lazy" src="media/shot-3-ferry.jpg" alt="A harbor with a ferry crossing">
+  <img loading="lazy" src="media/shot-4-mines.jpg" alt="A harbor with mines">
+  <img loading="lazy" src="media/shot-5-moving-dock.jpg" alt="A harbor with a moving dock">
+  <img loading="lazy" src="media/shot-6-three-stars.jpg" alt="The results screen showing three stars">
+</div>
+
+<section class="price">
+  <h2>Free to start. One price for the rest.</h2>
+  <p>The first 100 harbors, the Daily Harbor and Game Center are free. A single $2.99 purchase opens Harbors 101 to 5,000 and Free Play. No ads and no subscriptions, ever.</p>
 </section>
-<section>
-<h2>Help and privacy</h2>
-<p><a href="support">Support and common questions</a><br><a href="privacy">Privacy policy</a></p>
-</section>
-<nav><a href="./">Home</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
-</main>
+
+<nav><a href="./">Home</a><a href="support">Support</a><a href="privacy">Privacy</a><a href="mailto:support@wakemail.app">Contact</a></nav>
+<p class="copy">© 2026 Eric Lemmons</p>
+</div>
+
+<script>
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+</script>
 </body>
 </html>
